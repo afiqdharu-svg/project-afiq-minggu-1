@@ -11,7 +11,7 @@ public class cartmatrixvalidator {
                 "Monitor 24 Inch" };
         double[] unitPrices = { 14_500_000, 850_000, 250_000, 350_000, 2_100_000 };
         int[] quantities = { 1, 2, 2, 1, 3 };
-        boolean[] inStock = { true, true, true, true, true };
+        boolean[] inStock = { true, true, false, true, true };
 
         double totalBelanja = 0.0;
         int purchasedKinds = 0; // jumlah jenis barang yang berhasil dibeli
