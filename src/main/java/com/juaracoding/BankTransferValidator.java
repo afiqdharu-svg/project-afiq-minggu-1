@@ -7,7 +7,7 @@ import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-public class tugaspraktikmandiriM1 {
+public class BankTransferValidator {
 
     public static void main(String[] args) {
         // Dataset uji mentah (raw banking transfer logs)
